@@ -3,6 +3,8 @@
 A tiny demo repo to show what [Migration Autopilot](https://github.com/marketplace/actions/migration-autopilot)
 catches.
 
+📺 **[60-second demo →](https://www.loom.com/share/ab8d293bd8b94baa89fb6ab090a2c974)**
+
 ## What's inside
 
 - `prisma/schema.prisma` — a minimal Prisma schema (one `User` table).
