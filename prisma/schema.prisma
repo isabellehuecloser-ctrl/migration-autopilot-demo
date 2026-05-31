@@ -1,0 +1,18 @@
+// Minimal Prisma schema for the Migration Autopilot demo.
+// Real apps would add many more models; this one is intentionally tiny so the
+// demo focuses on the migration footguns the Action catches, not on Prisma itself.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id        Int      @id @default(autoincrement())
+  email     String   @unique
+  createdAt DateTime @default(now())
+}
